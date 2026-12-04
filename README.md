@@ -1,6 +1,3 @@
-Here's the updated README you can copy over:
-
-```markdown
 # iOS App Genesis Mega Prompt
 
 A comprehensive 23-section template for building iOS apps with AI coding assistants like Claude Code, Codex, or Gemini.
@@ -27,4 +24,3 @@ There are two versions:
 - Simplified XS version (for local models): [ios-genesis-prompt-xs.md](ios-genesis-prompt-xs.md)
 
 The XS version is used in the Local AI Coding series (testing small post-trained and distilled models on generating iOS apps). Videos and notes will be linked here as they are published.
-```
